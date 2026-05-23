@@ -1,0 +1,24 @@
+$color-accent: hsl(174, 82%, 38%);
+$color-primary: $color-accent;
+$color-secondary: hsl(38, 92%, 62%);
+$color-coral: hsl(13, 100%, 67%);
+$color-text: hsl(170, 16%, 18%);
+$color-text-soft: hsl(166, 9%, 48%);
+$color-dark: hsl(170, 16%, 18%);
+$color-gray: hsl(42, 45%, 94%);
+$color-page-bg: hsl(38, 55%, 96%);
+$color-configurator: hsl(42, 55%, 98%);
+$color-panel: hsl(45, 70%, 99%);
+$color-line: hsl(39, 33%, 86%);
+$color-stroke: hsl(170, 16%, 24%);
+$shadow-soft: 0 1.5rem 4rem rgba(54, 45, 31, 0.1);
+$shadow-panel: 0 1rem 2.5rem rgba(54, 45, 31, 0.12);
+
+$layout-header-height: 5.5rem;
+$layout-sider-width: 22rem;
+$layout-footer-height: 4rem;
+
+$screen-sm: 480px;
+$screen-md: 768px;
+$screen-lg: 976px;
+$screen-xl: 1440px;
